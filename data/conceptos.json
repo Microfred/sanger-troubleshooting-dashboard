@@ -1,0 +1,66 @@
+[
+ {
+  "orden": 1,
+  "grupo": "Fundamento",
+  "termino": "Terminación de cadena",
+  "explicacion": "Sanger, Nicklen y Coulson describieron en 1977 un método que usa análogos 2',3'-didesoxi de los nucleótidos normales, que actúan como inhibidores específicos de la ADN polimerasa y terminan la cadena.",
+  "fuente_titulo": "Sanger et al., PNAS 1977 (PubMed)",
+  "fuente_url": "https://pubmed.ncbi.nlm.nih.gov/271968/"
+ },
+ {
+  "orden": 2,
+  "grupo": "Fundamento",
+  "termino": "ddNTP",
+  "explicacion": "Nucleótido sin el grupo hidroxilo en 3'. Sin ese grupo no se puede formar el siguiente enlace fosfodiéster, así que la polimerasa deja de extender la cadena.",
+  "fuente_titulo": "Sigma-Aldrich, pasos de la secuenciación Sanger",
+  "fuente_url": "https://www.sigmaaldrich.com/CA/en/technical-documents/protocol/genomics/sequencing/sanger-sequencing"
+ },
+ {
+  "orden": 3,
+  "grupo": "Fundamento",
+  "termino": "Terminadores marcados",
+  "explicacion": "Cada uno de los cuatro ddNTPs lleva un fluoróforo de distinto color, así que toda la secuenciación cabe en una sola reacción en lugar de cuatro.",
+  "fuente_titulo": "Thermo Fisher, cómo funciona la secuenciación Sanger",
+  "fuente_url": "https://www.thermofisher.com/blog/behindthebench/how-does-sanger-sequencing-work"
+ },
+ {
+  "orden": 4,
+  "grupo": "Fundamento",
+  "termino": "Electroferograma",
+  "explicacion": "Representa la migración de los productos marcados por electroforesis capilar: cada pico es un fragmento terminado en una base y su color indica cuál.",
+  "fuente_titulo": "Genewiz, análisis de datos Sanger",
+  "fuente_url": "https://blog.genewiz.com/analyzing-sanger-sequencing-data"
+ },
+ {
+  "orden": 5,
+  "grupo": "Fundamento",
+  "termino": "Valor de calidad (QV, Phred)",
+  "explicacion": "Estima por base la probabilidad de error: QV = −10 log10(P), un concepto que viene del programa phred (Ewing y Green, 1998). QV 20 equivale a una probabilidad de error de 1% y QV 30 a 0.1%.",
+  "fuente_titulo": "Massey Genome Service, boletín técnico",
+  "fuente_url": "https://www.massey.ac.nz/documents/548/MGS_ABI_Sequencing_Service_Technical_Bulletin_-_January_2022.pdf"
+ },
+ {
+  "orden": 6,
+  "grupo": "Fundamento",
+  "termino": "Longitud de lectura y precisión",
+  "explicacion": "Thermo Fisher indica lecturas de hasta 1000 pb y una precisión de hasta 99.99%.",
+  "fuente_titulo": "Thermo Fisher, folleto del flujo de trabajo Sanger",
+  "fuente_url": "https://assets.thermofisher.com/TFS-Assets/GSD/brochures/sanger-sequencing-workflow-brochure.pdf"
+ },
+ {
+  "orden": 7,
+  "grupo": "Lo esperable",
+  "termino": "Inicio de la lectura",
+  "explicacion": "Se espera que la calidad de las primeras 25 a 35 bases de la secuencia sea mala.",
+  "fuente_titulo": "MSU RTSF, guía de buenas y malas prácticas en Sanger",
+  "fuente_url": "https://rtsf.natsci.msu.edu/_assets/files/genomics/Sanger_Sequencing_Best_and_Worst_Practices_Guide_25April2024.pdf"
+ },
+ {
+  "orden": 8,
+  "grupo": "Lo esperable",
+  "termino": "Fin de la lectura",
+  "explicacion": "La calidad de la traza se deteriora hacia las 700–900 bases; además, la calidad de las primeras 15–40 bases suele ser pobre por la unión del primer.",
+  "fuente_titulo": "Wikipedia, Sanger sequencing",
+  "fuente_url": "https://en.wikipedia.org/wiki/Sanger_sequencing"
+ }
+]

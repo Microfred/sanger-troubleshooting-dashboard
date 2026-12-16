@@ -54,19 +54,50 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-
 .ts-notes ul{margin:8px 0 0;padding-left:1.2em}
 .ts-src{margin:0;color:var(--muted);font-size:13px}
 .ts-src a{color:inherit}
+.ts-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:13px}
+.ts-nav a{color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:3px 10px;text-decoration:none;background:var(--panel)}
+.ts-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;align-items:stretch}
+.ts-step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.ts-step-h{display:flex;gap:10px;align-items:baseline}
+.ts-step-n{font-family:Georgia,serif;font-size:26px;line-height:1;color:var(--accent);min-width:1em}
+.ts-step-e{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.ts-step-t{margin:0;font-size:15px;font-weight:600}
+.ts-step p{margin:0;font-size:14px;line-height:1.45}
+.ts-step .ts-grow{flex:1}
+.ts-go{align-self:flex-start;font:inherit;font-size:13px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer}
+.ts-go:hover{border-color:var(--fg)}
+.ts-ref{font-size:12px;color:var(--muted)}
+.ts-ref a{color:inherit}
+.ts-conc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;align-items:start}
+.ts-big{font-size:22px;font-family:Georgia,serif;font-weight:400}
 </style>
 </head>
 <body>
 <div class="ts">
 <header>
 <h1 class="ts-title">Troubleshooting en secuenciación Sanger</h1>
-<p class="ts-lead">La guía de Life Sequencing describe <b id="lead_n">—</b> problemas habituales de la secuenciación Sanger; el origen más frecuente es <b id="lead_area">—</b> (<b id="lead_k">—</b> casos).</p>
+<p class="ts-lead">La guía de Life Sequencing describe <b id="lead_n">—</b> problemas habituales de la secuenciación Sanger; el área con más casos es <b id="lead_area">—</b> (<b id="lead_k">—</b> casos).</p>
 <div class="ts-tiles">
 <div class="ts-tile"><span class="ts-num" id="t_casos">—</span><span class="ts-lab">casos documentados</span></div>
 <div class="ts-tile"><span class="ts-num" id="t_areas">—</span><span class="ts-lab">áreas de origen</span></div>
 <div class="ts-tile"><span class="ts-num" id="t_sint">—</span><span class="ts-lab">tipos de síntoma</span></div>
 </div>
+<nav class="ts-nav" aria-label="Secciones"><a href="#fundamento">Fundamento</a><a href="#conceptos">Conceptos clave</a><a href="#problemas">Problemas comunes</a><a href="#casos">Casos y soluciones</a><a href="#checklist">Antes de secuenciar</a></nav>
 </header>
+<section id="fundamento">
+<h2 class="ts-big">Cómo funciona la secuenciación Sanger</h2>
+<p class="ts-hint">En 1977, Sanger, Nicklen y Coulson describieron un método de terminación de cadena con análogos didesoxi de los nucleótidos. La versión actual usa terminadores marcados con fluorescencia y electroforesis capilar. Cada etapa tiene sus propios problemas: el botón de cada tarjeta lleva a los casos de su área.</p>
+<div class="ts-flow" id="flujo"></div>
+</section>
+<section id="conceptos">
+<h2 class="ts-h2">Conceptos clave</h2>
+<p class="ts-hint">Cada concepto lleva la fuente de donde sale.</p>
+<div class="ts-conc" id="conc"></div>
+</section>
+<section id="problemas">
+<h2 class="ts-big">Problemas comunes</h2>
+<p class="ts-hint">Los casos de la guía de Life Sequencing, agrupados por el área donde se originan. La guía no da frecuencias de ocurrencia: los conteos son el número de casos que la guía documenta, no con qué frecuencia ocurre cada problema en el laboratorio.</p>
+</section>
 <section id="mapa">
 <h2 class="ts-h2">¿Dónde se originan los problemas?</h2>
 <p class="ts-hint">Casos por área de origen y tipo de síntoma. Haz clic en una celda, una fila o una columna para filtrar la lista de abajo.</p>
@@ -91,6 +122,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-
 <details class="ts-notes">
 <summary>Alcance y límites de estos datos</summary>
 <ul>
+<li>El fundamento y los conceptos clave no vienen de la guía de Life Sequencing: están resumidos de las fuentes enlazadas en cada tarjeta (Sanger et al. 1977, Thermo Fisher, Sigma-Aldrich, Massey Genome Service, MSU, Genewiz, Wikipedia). El vínculo entre cada etapa y un área de casos es mío.</li>
 <li>La página trata solo secuenciación Sanger por electroforesis capilar con química BigDye (Applied Biosystems); no cubre Illumina, Nanopore ni PacBio.</li>
 <li>El texto original está en portugués (autor: Ricardo Dalla Costa, Life Technologies / Thermo Fisher); aquí está resumido y traducido al español.</li>
 <li>El área de origen y el tipo de síntoma son una clasificación mía para poder filtrar: varios casos tienen más de una causa posible y se asignó la más probable según la descripción de la página.</li>

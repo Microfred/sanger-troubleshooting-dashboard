@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const D = window.SANGER || { casos: [], buenas_practicas: [], oscilacion: [] };
+  const D = window.SANGER || { casos: [], buenas_practicas: [], oscilacion: [], fundamento: [], conceptos: [] };
   const casos = D.casos;
   const S = { area: '', sint: '', q: '' };
   const $ = (id) => document.getElementById(id);
@@ -279,6 +279,59 @@
     });
   }
 
+  function link(src, url, title) {
+    if (!url || String(url).indexOf('https://') !== 0) return null;
+    const p = mk('div', 'ts-ref');
+    const l = mk('a', null, title);
+    l.setAttribute('href', url); l.setAttribute('target', '_blank'); l.setAttribute('rel', 'noopener');
+    p.appendChild(document.createTextNode('Fuente: ')); p.appendChild(l);
+    return p;
+  }
+
+  function renderFundamento() {
+    const el = $('flujo');
+    el.replaceChildren();
+    (D.fundamento || []).slice().sort((a, b) => a.orden - b.orden).forEach((r) => {
+      const n = casos.filter((c) => c.area === r.area).length;
+      const s = mk('article', 'ts-step');
+      const h = mk('div', 'ts-step-h');
+      h.appendChild(mk('span', 'ts-step-n', r.orden <= 5 ? r.orden : '+'));
+      const w = mk('div');
+      w.appendChild(mk('div', 'ts-step-e', r.etapa));
+      w.appendChild(mk('h3', 'ts-step-t', r.titulo));
+      h.appendChild(w);
+      s.appendChild(h);
+      s.appendChild(mk('p', 'ts-grow', r.descripcion));
+      const ref = link(null, r.fuente_url, r.fuente_titulo);
+      if (ref) s.appendChild(ref);
+      const b = mk('button', 'ts-go', 'Ver ' + n + (n === 1 ? ' caso' : ' casos') + ' de «' + r.area + '»');
+      b.type = 'button';
+      b.addEventListener('click', () => {
+        S.area = r.area; S.sint = ''; S.q = ''; $('buscar').value = '';
+        update();
+        $('casos').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      s.appendChild(b);
+      el.appendChild(s);
+    });
+  }
+
+  function renderConceptos() {
+    const el = $('conc');
+    el.replaceChildren();
+    (D.conceptos || []).slice().sort((a, b) => a.orden - b.orden).forEach((r) => {
+      const c = mk('article', 'ts-card');
+      c.appendChild(mk('div', 'ts-step-e', r.grupo));
+      c.appendChild(mk('h3', 'ts-step-t', r.termino));
+      const p = mk('p', 'ts-det', r.explicacion);
+      p.style.margin = '6px 0';
+      c.appendChild(p);
+      const ref = link(null, r.fuente_url, r.fuente_titulo);
+      if (ref) c.appendChild(ref);
+      el.appendChild(c);
+    });
+  }
+
   function update() {
     $('sel_area').value = S.area;
     $('sel_sint').value = S.sint;
@@ -289,6 +342,8 @@
   renderNumbers();
   buildSelects();
   renderChecklists();
+  renderFundamento();
+  renderConceptos();
   update();
   let rt;
   window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(renderHeat, 150); });

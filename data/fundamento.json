@@ -1,0 +1,56 @@
+[
+ {
+  "orden": 1,
+  "etapa": "Molde y primer",
+  "titulo": "Preparar el molde",
+  "descripcion": "Se parte de un producto de PCR o un plásmido purificado y cuantificado, con un solo primer. La reacción no puede multiplexarse: debe haber un solo molde y un solo sitio de unión del primer; si hay varios, aparece ruido y baja la calidad.",
+  "area": "Muestra y reacción",
+  "fuente_titulo": "Thermo Fisher, soporte de secuenciación Sanger",
+  "fuente_url": "https://www.thermofisher.com/kr/ko/home/technical-resources/technical-reference-library/capillary-electrophoresis-applications-support-center/sanger-sequencing-support/sanger-sequencing-support-getting-started.html"
+ },
+ {
+  "orden": 2,
+  "etapa": "Reacción de secuenciación",
+  "titulo": "Copiar el molde con terminadores marcados",
+  "descripcion": "Una polimerasa copia el molde a partir del primer con dNTPs normales y, en baja proporción, ddNTPs marcados con fluorescencia. Cuando la polimerasa incorpora un ddNTP al azar, la extensión se detiene: se obtiene una mezcla de fragmentos de distinta longitud, cada uno terminado en un ddNTP.",
+  "area": "Muestra y reacción",
+  "fuente_titulo": "Sigma-Aldrich, pasos de la secuenciación Sanger",
+  "fuente_url": "https://www.sigmaaldrich.com/CA/en/technical-documents/protocol/genomics/sequencing/sanger-sequencing"
+ },
+ {
+  "orden": 3,
+  "etapa": "Purificación",
+  "titulo": "Limpiar la reacción",
+  "descripcion": "Se eliminan los ddNTPs marcados que no se incorporaron, para que no ensucien el electroferograma. El flujo de trabajo incluye además una limpieza del producto de PCR antes de la reacción de secuenciación.",
+  "area": "Purificación",
+  "fuente_titulo": "Thermo Fisher, qué es la secuenciación Sanger",
+  "fuente_url": "https://www.thermofisher.com/us/en/home/life-science/sequencing/sequencing-learning-center/capillary-electrophoresis-information/what-is-sanger-sequencing.html"
+ },
+ {
+  "orden": 4,
+  "etapa": "Electroforesis capilar",
+  "titulo": "Separar y detectar los fragmentos",
+  "descripcion": "Los fragmentos migran por un capilar de vidrio con polímero según su longitud, con resolución de un solo nucleótido. En la ventana de detección un láser excita el fluoróforo y un sensor registra la luz emitida; cada color identifica el ddNTP terminal.",
+  "area": "Instrumento y consumibles",
+  "fuente_titulo": "Thermo Fisher, cómo funciona la secuenciación Sanger",
+  "fuente_url": "https://www.thermofisher.com/blog/behindthebench/how-does-sanger-sequencing-work"
+ },
+ {
+  "orden": 5,
+  "etapa": "Análisis de datos",
+  "titulo": "Leer el electroferograma",
+  "descripcion": "El software (basecaller) convierte la señal de los cuatro colores en un electroferograma y en la secuencia. Con datos de mala calidad su interpretación no siempre es exacta, por eso conviene revisar los picos a ojo.",
+  "area": "Software y análisis",
+  "fuente_titulo": "Genewiz, análisis de datos Sanger",
+  "fuente_url": "https://blog.genewiz.com/analyzing-sanger-sequencing-data"
+ },
+ {
+  "orden": 6,
+  "etapa": "Transversal",
+  "titulo": "El propio molde",
+  "descripcion": "Algunas secuencias son difíciles aunque todo lo demás esté bien: las regiones ricas en GC, las repetitivas y los polimorfismos de inserción-deleción alteran la lectura.",
+  "area": "Secuencia molde",
+  "fuente_titulo": "Life Sequencing, troubleshooting",
+  "fuente_url": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ }
+]
