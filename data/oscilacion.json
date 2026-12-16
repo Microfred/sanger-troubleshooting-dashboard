@@ -1,0 +1,8 @@
+[
+  {"causa": "Burbujas en el bloque o en el capilar"},
+  {"causa": "Error en la preparación del buffer"},
+  {"causa": "Buffer viejo"},
+  {"causa": "Capilar obstruido"},
+  {"causa": "Descomposición del polímero"},
+  {"causa": "Arco voltaico"}
+]

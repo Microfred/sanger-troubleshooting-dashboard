@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting en secuenciación Sanger</title>
+<style>
+:root{--fg:#1f1f1e;--muted:#6b6a67;--bg:#faf9f5;--panel:#ffffff;--line:#dedcd3;--ok:#2e8b57;--accent:#3b6fb6}
+@media (prefers-color-scheme:dark){:root{--fg:#ecebe6;--muted:#a3a29b;--bg:#1b1b1a;--panel:#252523;--line:#3d3d3a;--ok:#4cb37a;--accent:#6b9be0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+.ts{display:flex;flex-direction:column;gap:32px;max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+.ts-title{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:30px;margin:0 0 8px}
+.ts-lead{margin:0;font-size:18px;line-height:1.4}
+.ts-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:20px}
+.ts-tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.ts-num{font-family:Georgia,serif;font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
+.ts-lab{color:var(--muted);font-size:13px}
+.ts-h2{font-size:18px;font-weight:600;margin:0 0 4px}
+.ts-hint{margin:0 0 12px;color:var(--muted);font-size:13px}
+.ts-heat{min-height:260px;position:relative}
+.ts-t{font-size:12px;fill:var(--muted)}
+.ts-clk,.ts-cell{cursor:pointer}
+.ts-cell:focus-visible{outline:2px solid var(--fg)}
+.ts-tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.15);color:var(--muted);font-size:13px;padding:4px 8px;border-radius:8px;white-space:nowrap;z-index:2}
+.ts-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.ts-input,.ts-select,.ts-btn{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font:inherit}
+.ts-input{flex:1 1 200px;min-width:0}
+.ts-btn{cursor:pointer}
+.ts-count{margin:0 0 12px;color:var(--muted);font-size:13px}
+.ts-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;min-height:120px;align-items:start}
+.ts-empty{grid-column:1/-1;margin:0;color:var(--muted)}
+.ts-case{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.ts-case-h{display:flex;gap:8px;align-items:baseline}
+.ts-id{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px;min-width:1.6em}
+.ts-case-t{margin:0;font-size:15px;font-weight:600}
+.ts-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ts-chip{font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.ts-det,.ts-act{margin:0;font-size:14px;line-height:1.45}
+.ts-act{border-left:3px solid var(--ok);padding-left:8px}
+.ts-fig{margin:0}
+.ts-fig svg{display:block;width:100%;height:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.ts-cap{margin-top:4px;color:var(--muted);font-size:12px}
+.ts-more{font-size:12px;color:var(--muted)}
+.ts-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;align-items:start}
+.ts-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.ts-item{padding:8px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.4}
+.ts-item:first-child{border-top:0}
+.ts-item b{display:block;font-weight:600}
+.ts-item span{color:var(--muted)}
+.ts-item .ts-plain{color:var(--fg)}
+.ts-notes{color:var(--muted);font-size:13px;line-height:1.5}
+.ts-notes summary{cursor:pointer;color:var(--fg)}
+.ts-notes ul{margin:8px 0 0;padding-left:1.2em}
+.ts-src{margin:0;color:var(--muted);font-size:13px}
+.ts-src a{color:inherit}
+</style>
+</head>
+<body>
+<div class="ts">
+<header>
+<h1 class="ts-title">Troubleshooting en secuenciación Sanger</h1>
+<p class="ts-lead">La guía de Life Sequencing describe <b id="lead_n">—</b> problemas habituales de la secuenciación Sanger; el origen más frecuente es <b id="lead_area">—</b> (<b id="lead_k">—</b> casos).</p>
+<div class="ts-tiles">
+<div class="ts-tile"><span class="ts-num" id="t_casos">—</span><span class="ts-lab">casos documentados</span></div>
+<div class="ts-tile"><span class="ts-num" id="t_areas">—</span><span class="ts-lab">áreas de origen</span></div>
+<div class="ts-tile"><span class="ts-num" id="t_sint">—</span><span class="ts-lab">tipos de síntoma</span></div>
+</div>
+</header>
+<section id="mapa">
+<h2 class="ts-h2">¿Dónde se originan los problemas?</h2>
+<p class="ts-hint">Casos por área de origen y tipo de síntoma. Haz clic en una celda, una fila o una columna para filtrar la lista de abajo.</p>
+<div class="ts-heat" id="heat"></div>
+</section>
+<section id="casos">
+<h2 class="ts-h2">Casos y soluciones</h2>
+<p class="ts-hint">Cada caso lleva un esquema ilustrativo dibujado para este dashboard: no es un electroferograma real, solo muestra el aspecto típico del problema. Colores de las bases: A verde, C azul, G negro, T rojo. Para ver datos reales, usa el enlace de cada caso a la página original.</p>
+<div class="ts-controls">
+<input id="buscar" class="ts-input" type="search" placeholder="Buscar: capilar, polímero, GC…" aria-label="Buscar en los casos">
+<select id="sel_area" class="ts-select" aria-label="Área de origen"></select>
+<select id="sel_sint" class="ts-select" aria-label="Tipo de síntoma"></select>
+<button id="reset" class="ts-btn" type="button">Limpiar filtros</button>
+</div>
+<p class="ts-count" aria-live="polite">Mostrando <b id="c_mostrados">—</b> de <b id="c_total">—</b> casos</p>
+<div class="ts-list" id="lista"></div>
+</section>
+<section class="ts-two" id="checklist">
+<div class="ts-card"><h2 class="ts-h2">Antes de secuenciar</h2><div id="prac"></div></div>
+<div class="ts-card"><h2 class="ts-h2">Si la corriente oscila, revisa</h2><div id="osc"></div></div>
+</section>
+<details class="ts-notes">
+<summary>Alcance y límites de estos datos</summary>
+<ul>
+<li>La página trata solo secuenciación Sanger por electroforesis capilar con química BigDye (Applied Biosystems); no cubre Illumina, Nanopore ni PacBio.</li>
+<li>El texto original está en portugués (autor: Ricardo Dalla Costa, Life Technologies / Thermo Fisher); aquí está resumido y traducido al español.</li>
+<li>El área de origen y el tipo de síntoma son una clasificación mía para poder filtrar: varios casos tienen más de una causa posible y se asignó la más probable según la descripción de la página.</li>
+<li>La página no da umbrales numéricos de calidad, salvo un tiempo de atemperado del polímero y algunas posiciones del electroferograma que aparecen en los casos correspondientes. La tabla de cantidad de ADN molde y los electroferogramas de ejemplo son imágenes y no se incluyen.</li>
+<li>Los esquemas de cada caso son dibujos propios generados por código a partir de la descripción del problema; no reproducen las imágenes de la página original, que son de su autor.</li>
+<li>La página recomienda además la guía DNA Sequencing by Capillary Electrophoresis Guide, de Applied Biosystems.</li>
+</ul>
+</details>
+<p class="ts-src">Fuente: <a href="https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html" target="_blank" rel="noopener">Troubleshooting – Sequenciamento, Life Sequencing</a></p>
+</div>
+<script src="lib/d3.min.js"></script>
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

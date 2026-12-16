@@ -1,0 +1,8 @@
+[
+  {"tema": "PCR", "detalle": "Optimizar el protocolo para amplificar solo el fragmento de interés: los productos inespecíficos son una de las principales causas de mala calidad."},
+  {"tema": "Cantidad de ADN molde", "detalle": "Es crítica y varía según el tamaño del fragmento. La página da una tabla de referencia (como imagen) como punto de partida."},
+  {"tema": "Cuantificación", "detalle": "Se recomienda Qubit (fluorometría), que mide específicamente el ADN, en lugar de métodos por absorbancia."},
+  {"tema": "Purificación", "detalle": "Fundamental tanto para el producto de PCR como para la reacción de secuenciación. Se mencionan kits de Invitrogen y el BigDye XTerminator Purification Kit como opción rápida y fiable."},
+  {"tema": "Software", "detalle": "Verificar que el basecaller y el mobility file correspondan al kit (dye set) usado, y reanalizar si no coinciden."},
+  {"tema": "Ventana EPT", "detalle": "Revisar corriente, voltaje, temperatura del horno y potencia del láser durante la corrida."}
+]

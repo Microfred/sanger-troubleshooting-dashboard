@@ -1,0 +1,262 @@
+[
+ {
+  "id": 1,
+  "problema": "Amplificación inespecífica",
+  "area": "Muestra y reacción",
+  "sintoma": "Picos anómalos",
+  "detalle": "Picos verdes de adenilación al final de los fragmentos y picos superpuestos. Los productos inespecíficos de PCR son una de las principales causas de mala calidad.",
+  "accion": "Optimizar el protocolo de PCR para amplificar solo el fragmento de interés.",
+  "esquema": "doble",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 2,
+  "problema": "Exceso de ADN molde",
+  "area": "Muestra y reacción",
+  "sintoma": "Señal",
+  "detalle": "Perfil triangular de la señal y exceso de fragmentos cortos. También puede deberse a poco mix, poco primer, inhibidores o degradación del molde.",
+  "accion": "",
+  "esquema": "molde_exceso",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 3,
+  "problema": "Ausencia de señal",
+  "area": "Muestra y reacción",
+  "sintoma": "Señal",
+  "detalle": "Pérdida en la purificación, reacción fallida, falta de corriente, capilar obstruido, kit defectuoso o inhibidores (p. ej., fenol). Un pico alto al inicio indica ddNTP no incorporados.",
+  "accion": "",
+  "esquema": "sin_senal",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 4,
+  "problema": "Señal muy baja",
+  "area": "Muestra y reacción",
+  "sintoma": "Señal",
+  "detalle": "ADN insuficiente, inyección corta, sal, burbujas o poco volumen. La señal se confunde con el background.",
+  "accion": "",
+  "esquema": "senal_baja",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 5,
+  "problema": "Señal muy alta",
+  "area": "Muestra y reacción",
+  "sintoma": "Señal",
+  "detalle": "Exceso de ADN o inyección excesiva; genera ruido y falsos picos.",
+  "accion": "",
+  "esquema": "senal_alta",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 6,
+  "problema": "Señal tardía",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Resolución",
+  "detalle": "Capilares muy largos, inyección excesiva o variación de la temperatura de la sala. Suele asociarse a pérdida de resolución.",
+  "accion": "",
+  "esquema": "tardia",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 7,
+  "problema": "Background elevado",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Ruido",
+  "detalle": "Contaminación del agua, polímero, jeringas o bloques; suciedad en capilares o espejos; polímero viejo.",
+  "accion": "",
+  "esquema": "background",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 8,
+  "problema": "Contaminación de la reacción",
+  "area": "Purificación",
+  "sintoma": "Ruido",
+  "detalle": "\"Contaminación verde\" por extracción deficiente, talco u otros fluorescentes; también primers o productos inespecíficos.",
+  "accion": "",
+  "esquema": "contam_verde",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 9,
+  "problema": "Caída de una fluorescencia",
+  "area": "Software y análisis",
+  "sintoma": "Señal",
+  "detalle": "Versiones antiguas de Sequencing Analysis v5.2 con errores en el basecaller.",
+  "accion": "",
+  "esquema": "cae_fluor",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 10,
+  "problema": "Línea de base negativa",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Ruido",
+  "detalle": "Contaminación en todos los canales por debajo de cero.",
+  "accion": "Lavar los componentes con el wizard de Data Collection.",
+  "esquema": "base_negativa",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 11,
+  "problema": "Caída brusca de la línea de base",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Ruido",
+  "detalle": "Problema del equipo; puede haber pérdida de datos.",
+  "accion": "Contactar al fabricante.",
+  "esquema": "base_cae",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 12,
+  "problema": "Caída permanente de señal",
+  "area": "Secuencia molde",
+  "sintoma": "Señal",
+  "detalle": "Normalmente indica el final del fragmento (frecuente en fragmentos cortos), falta de mix o un problema de la polimerasa con ciertos contextos de secuencia.",
+  "accion": "",
+  "esquema": "senal_cae",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 13,
+  "problema": "Problemas de purificación",
+  "area": "Purificación",
+  "sintoma": "Ruido",
+  "detalle": "Centrifugación o concentración de alcohol incorrectas. Artefactos cerca de las posiciones 70, 120 y 180 indican purificación deficiente.",
+  "accion": "",
+  "esquema": "purif",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 14,
+  "problema": "Contaminación por etanol",
+  "area": "Purificación",
+  "sintoma": "Ruido",
+  "detalle": "Mancha fluorescente por remoción incompleta del etanol; causa errores en la asignación de bases.",
+  "accion": "",
+  "esquema": "etanol",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 15,
+  "problema": "Picos de polímero",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Picos anómalos",
+  "detalle": "Picos agudos de todos los colores por cristales de urea. Los picos de un solo color se deben a temperatura alta del polímero, poco volumen o fluctuaciones de corriente; burbujas o polvo también los generan. Los picos grandes al final son un artefacto normal sin efecto en la calidad.",
+  "accion": "Sacar el polímero del refrigerador unos 30 min antes de usarlo.",
+  "esquema": "polimero",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 16,
+  "problema": "Capilar viejo",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Resolución",
+  "detalle": "Picos arrastrados hacia la derecha con mala resolución. Una inyección excesiva o un primer contaminado con n+1/n-1 dan perfiles similares.",
+  "accion": "",
+  "esquema": "capilar_viejo",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 17,
+  "problema": "Suciedad en el capilar",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Resolución",
+  "detalle": "Picos agudos que se van ensanchando por obstrucción temporal (proteínas, residuos de extracción). La pérdida gradual de resolución puede deberse también a degradación, formamida, inyección excesiva u oscilación de corriente.",
+  "accion": "",
+  "esquema": "capilar_sucio",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 18,
+  "problema": "Formamida degradada",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Resolución",
+  "detalle": "Afecta la captura de fluorescencia y la migración. La formamida de buena calidad permanece congelada.",
+  "accion": "Si está líquida, reemplazarla.",
+  "esquema": "formamida",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 19,
+  "problema": "Dímeros de primers",
+  "area": "Muestra y reacción",
+  "sintoma": "Picos anómalos",
+  "detalle": "Se amplifican preferentemente los fragmentos cortos.",
+  "accion": "Rediseñar los primers y usar enzimas hot start.",
+  "esquema": "dimeros",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 20,
+  "problema": "Picos irregulares de C (BigDye v3.1)",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Picos anómalos",
+  "detalle": "Degradación del kit o de la formamida por exposición a luz, calor o ácido. Resuspender en agua puede causar estructuras internas y fallas de migración.",
+  "accion": "",
+  "esquema": "pico_c",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 21,
+  "problema": "Picos irregulares de G (BigDye v1.1 y v3.1)",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Picos anómalos",
+  "detalle": "Mismas causas que los picos irregulares de C.",
+  "accion": "",
+  "esquema": "pico_g",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 22,
+  "problema": "Compresión de picos",
+  "area": "Secuencia molde",
+  "sintoma": "Resolución",
+  "detalle": "Ocurre en regiones ricas en GC por desnaturalización incompleta.",
+  "accion": "",
+  "esquema": "compresion",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 23,
+  "problema": "Picos dobles en bases específicas",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Picos anómalos",
+  "detalle": "Calibración espectral incorrecta o exceso de muestra en el capilar.",
+  "accion": "",
+  "esquema": "dobles_puntuales",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 24,
+  "problema": "Secuencias repetitivas",
+  "area": "Secuencia molde",
+  "sintoma": "Picos anómalos",
+  "detalle": "La polimerasa tiene dificultad para sintetizar; hay picos superpuestos tras la región repetitiva.",
+  "accion": "",
+  "esquema": "repetitiva",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 25,
+  "problema": "Polimorfismos de inserción-deleción",
+  "area": "Secuencia molde",
+  "sintoma": "Picos anómalos",
+  "detalle": "Superposición de picos desde el punto de la variante.",
+  "accion": "",
+  "esquema": "indel",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ },
+ {
+  "id": 26,
+  "problema": "Pérdida de resolución a mitad de secuencia",
+  "area": "Instrumento y consumibles",
+  "sintoma": "Resolución",
+  "detalle": "Contaminantes en la muestra o en el sistema, burbujas en el capilar o reemplazo parcial del polímero viejo por polímero nuevo.",
+  "accion": "",
+  "esquema": "resol_media",
+  "enlace": "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
+ }
+]
