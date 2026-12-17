@@ -24,3 +24,11 @@ Página independiente (HTML + JavaScript, sin servidor ni dependencias externas)
 - El área de origen y el tipo de síntoma de cada caso son una clasificación propia para poder filtrar; no vienen de la página.
 - Los esquemas de cada caso son dibujos generados por código para ilustrar el aspecto típico del problema. No son datos reales ni reproducen las imágenes de la página original, que son de su autor; cada caso enlaza a la página para ver los electroferogramas reales.
 - La página original no da umbrales numéricos de calidad (salvo un tiempo de atemperado del polímero y algunas posiciones del electroferograma), y su tabla de cantidad de ADN molde es una imagen que no se incluye.
+
+## Autor
+
+Dashboard creado y mantenido por **Dr. en C. Juan Alfredo Hernández García**.
+Laboratorio de Biología Molecular de Bacterias y Levaduras, Departamento de Microbiología, Escuela Nacional de Ciencias Biológicas (ENCB), Instituto Politécnico Nacional (IPN).
+GitHub: [@Microfred](https://github.com/Microfred)
+
+El contenido de los casos de troubleshooting proviene de la guía de Ricardo Dalla Costa (Life Technologies / Thermo Fisher), resumida y traducida; el autor de este repositorio es responsable de la clasificación, los esquemas y el fundamento añadido.
