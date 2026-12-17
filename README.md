@@ -29,6 +29,10 @@ Página independiente (HTML + JavaScript, sin servidor ni dependencias externas)
 
 Dashboard creado y mantenido por **Dr. en C. Juan Alfredo Hernández García**.
 Laboratorio de Biología Molecular de Bacterias y Levaduras, Departamento de Microbiología, Escuela Nacional de Ciencias Biológicas (ENCB), Instituto Politécnico Nacional (IPN).
+Correo institucional: jahernandezga@ipn.mx
+ORCID: [0000-0001-7094-7900](https://orcid.org/0000-0001-7094-7900)
 GitHub: [@Microfred](https://github.com/Microfred)
+Google Scholar: [perfil](https://scholar.google.com/citations?user=y2C9ufEAAAAJ&hl=es)
+ResearchGate: [perfil](https://www.researchgate.net/profile/Juan-Alfredo-Garcia)
 
 El contenido de los casos de troubleshooting proviene de la guía de Ricardo Dalla Costa (Life Technologies / Thermo Fisher), resumida y traducida; el autor de este repositorio es responsable de la clasificación, los esquemas y el fundamento añadido.
