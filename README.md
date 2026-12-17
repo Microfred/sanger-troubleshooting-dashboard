@@ -25,6 +25,12 @@ Página independiente (HTML + JavaScript, sin servidor ni dependencias externas)
 - Los esquemas de cada caso son dibujos generados por código para ilustrar el aspecto típico del problema. No son datos reales ni reproducen las imágenes de la página original, que son de su autor; cada caso enlaza a la página para ver los electroferogramas reales.
 - La página original no da umbrales numéricos de calidad (salvo un tiempo de atemperado del polímero y algunas posiciones del electroferograma), y su tabla de cantidad de ADN molde es una imagen que no se incluye.
 
+## Licencia y cita
+
+- El código (`index.html`, `app.js`) se distribuye con licencia MIT (archivo `LICENSE`). D3 conserva su propia licencia ISC (`lib/d3-LICENSE.txt`).
+- La licencia no se extiende a la guía original de Life Sequencing, de la que provienen los casos: sus textos e imágenes pertenecen a su autor. Para las fuentes del fundamento, ver los enlaces de cada tarjeta.
+- Para citar este repositorio, GitHub muestra el botón «Cite this repository» a partir de `CITATION.cff`.
+
 ## Autor
 
 Dashboard creado y mantenido por **Dr. en C. Juan Alfredo Hernández García**.

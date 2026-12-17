@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Si usas este dashboard, cítalo con estos datos."
+type: software
+title: "Dashboard de troubleshooting en secuenciación Sanger"
+abstract: "Dashboard interactivo en español con el fundamento de la secuenciación Sanger por electroforesis capilar y 26 casos de troubleshooting, resumidos de la guía de Life Sequencing."
+authors:
+  - family-names: "Hernández García"
+    given-names: "Juan Alfredo"
+    orcid: "https://orcid.org/0000-0001-7094-7900"
+    email: "jahernandezga@ipn.mx"
+    affiliation: "Escuela Nacional de Ciencias Biológicas, Instituto Politécnico Nacional"
+repository-code: "https://github.com/Microfred/sanger-troubleshooting-dashboard"
+url: "https://microfred.github.io/sanger-troubleshooting-dashboard/"
+license: MIT
+date-released: "2026-12-16"
+keywords:
+  - Sanger sequencing
+  - troubleshooting
+  - capillary electrophoresis
+  - bioinformatics
+references:
+  - type: website
+    title: "Troubleshooting – Sequenciamento"
+    authors:
+      - family-names: "Dalla Costa"
+        given-names: "Ricardo"
+    publisher:
+      name: "Life Sequencing"
+    url: "https://lifesequencing.blogspot.com/p/troubleshooting-sequenciamento.html"
